@@ -1,0 +1,17 @@
+{
+  "name": "pixel-snap-cli",
+  "version": "1.0.0",
+  "description": "Pixel-snap PNGs in a folder: reduces to pixel-art resolution then upscales back to original size via nearest-neighbor.",
+  "bin": {
+    "pixel-snap": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": ["pixel-art", "pixel-snap", "sprite", "png", "cli"],
+  "license": "MIT"
+}
